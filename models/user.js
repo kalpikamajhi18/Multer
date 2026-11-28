@@ -28,6 +28,10 @@ const userCreate = new mongoose.Schema({
                maxLength: [10, 'number cannot be more then 10 digit'],
                minLength:  [10, 'number cannot be less then 10 digit']
          },
+         profilePhoto: {
+                 type: String,
+                 default: ""
+         }
 
     },
 
